@@ -2,7 +2,7 @@
     "name": "terminal-error-sound",
     "displayName": "D-Boss Error Sound",
     "description": "Plays a sound when an error occurs in the VS code terminal",
-    "publisher": "hari",
+    "publisher": "HariPrasad",
     "version": "0.0.1",
     "icon": "D boss.jpg",
     "engines": {
