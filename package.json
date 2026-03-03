@@ -1,0 +1,49 @@
+{
+    "name": "terminal-error-sound",
+    "displayName": "D-Boss Error Sound",
+    "description": "Plays a sound when an error occurs in the VS code terminal",
+    "publisher": "hari",
+    "version": "0.0.1",
+    "icon": "D boss.jpg",
+    "engines": {
+        "vscode": "^1.93.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "*"
+    ],
+    "main": "./out/extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "terminal-error-sound.testSound",
+                "title": "Test Terminal Error Sound"
+            }
+        ],
+        "configuration": {
+            "title": "Terminal Error Sound",
+            "properties": {
+                "terminalErrorSound.soundFilePath": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Absolute path to the .wav sound file to play on error. Leave empty to use default system beep."
+                }
+            }
+        }
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./",
+        "pretest": "npm run compile && npm run lint",
+        "lint": "eslint src --ext ts",
+        "test": "node ./out/test/runTest.js"
+    },
+    "devDependencies": {
+        "@types/node": "18.x",
+        "@types/vscode": "^1.93.0",
+        "typescript": "^5.3.3"
+    }
+}
